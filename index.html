@@ -5,14 +5,14 @@
 
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-  <meta name="description" content="Julia M. Gauglitz, Ph.D. - metabolomics, Global FoodOmics and valorization at the University of Antwerp">
+  <meta name="description" content="Julia M. Gauglitz, Ph.D. - metabolomics, Global FoodOmics and technology transfer at the University of Antwerp">
   <meta name="author" content="Julia M. Gauglitz">
 
   <title>Julia Gauglitz</title>
 
   <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
 
-  <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Barlow+Condensed:400,500,600,700" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i,800,800i" rel="stylesheet">
   <link href="vendor/font-awesome/css/font-awesome.min.css" rel="stylesheet">
   <link href="vendor/devicons/css/devicons.min.css" rel="stylesheet">
@@ -21,20 +21,120 @@
   <link href="css/resume.min.css" rel="stylesheet">
 
 <style>
+    :root {
+      --navy: #1f2236;
+      --blue: #458df4;
+      --blue-text: #2266cc;
+      --orange: #f4ac45;
+      --grey: #efefef;
+    }
+    body {
+      color: #4a4d5e;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Barlow Condensed', 'Saira Extra Condensed', sans-serif;
+      color: var(--navy);
+    }
+    h2 {
+      border-bottom: 3px solid var(--orange);
+      display: inline-block;
+      padding-bottom: 0.25rem;
+    }
     .bg-primary {
-      background-color: #0b5563 !important;
+      background-color: var(--navy) !important;
     }
     .text-primary {
-      color: #0b5563 !important;
+      color: var(--blue-text) !important;
     }
-    .subheading a {
-      color: #ff0000 !important;
+    h1 .text-primary {
+      color: var(--blue) !important;
     }
-    .img-profile {
-      width: 10rem;
-      height: 10rem;
+    a {
+      color: var(--blue-text);
+    }
+    a:hover, a:focus {
+      color: var(--navy);
+    }
+    .subheading, .subheading a {
+      color: var(--blue-text) !important;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 500;
+    }
+    #sideNav .navbar-nav .nav-item .nav-link {
+      color: rgba(255, 255, 255, 0.7);
+    }
+    #sideNav .navbar-nav .nav-item .nav-link:hover,
+    #sideNav .navbar-nav .nav-item .nav-link.active {
+      color: var(--orange);
+    }
+    #sideNav .navbar-brand .img-profile {
+      max-width: 14rem;
+      max-height: 14rem;
+      width: 14rem;
+      height: 14rem;
       object-fit: cover;
       object-position: top;
+      border-color: rgba(244, 172, 69, 0.6);
+    }
+    .list-social-icons a {
+      color: var(--navy);
+    }
+    .list-social-icons a:hover {
+      color: var(--blue);
+    }
+    .cv-link {
+      font-size: 1.2em;
+      font-weight: bold;
+      color: var(--blue-text);
+    }
+    .research-area p {
+      max-width: 52rem;
+    }
+    .papers-label {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--navy);
+      margin-top: 0.5rem;
+    }
+    .papers {
+      padding-left: 1.2rem;
+      margin-bottom: 0.5rem;
+    }
+    .papers li {
+      margin-bottom: 0.35rem;
+    }
+    .papers li::marker {
+      color: var(--orange);
+    }
+    .paper-venue {
+      color: #6c7080;
+      font-size: 0.9em;
+    }
+    .project-box {
+      background: var(--grey);
+      border-left: 4px solid var(--orange);
+      padding: 1rem 1.25rem;
+      height: 100%;
+    }
+    .project-box h4 {
+      font-size: 1.4rem;
+      margin-bottom: 0.5rem;
+    }
+    .project-box p {
+      margin-bottom: 0;
+    }
+    .photo-row img {
+      width: 100%;
+      height: 16rem;
+      object-fit: cover;
+    }
+    .figure {
+      width: 100%;
+    }
+    .code-link {
+      margin-top: 0.5rem;
     }
     @media (max-width: 575px) {
       h1 {
@@ -50,7 +150,7 @@
 
     <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
       <a class="navbar-brand js-scroll-trigger" href="#page-top">
-        <span class="d-block d-lg-none"></span>
+        <span class="d-block d-lg-none">Julia Gauglitz</span>
         <span class="d-none d-lg-block">
           <img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="img/Image.jpg" alt="Julia Gauglitz">
         </span>
@@ -64,10 +164,10 @@
             <a class="nav-link js-scroll-trigger" href="#about">About</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#experience">Research Interests</a>
+            <a class="nav-link js-scroll-trigger" href="#research">Research Areas</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#projects">Projects</a>
+            <a class="nav-link js-scroll-trigger" href="#techtransfer">Technology Transfer</a>
           </li>
           <li class="nav-item">
             <a class="nav-link js-scroll-trigger" href="#education">Education</a>
@@ -76,13 +176,7 @@
             <a class="nav-link js-scroll-trigger" href="#awards">Awards</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#skills">Research Experience</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#skillslist">Skills</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#interests">Publications</a>
+            <a class="nav-link js-scroll-trigger" href="#publications">Publications</a>
           </li>
         </ul>
       </div>
@@ -96,15 +190,15 @@
             <span class="text-primary">Gauglitz</span>
           </h1>
           <div class="subheading mb-5">
-            <a href="#">Senior Valorization Manager, University of Antwerp </a>
+            Senior Valorization Manager, University of Antwerp
           </div>
-          <p class="mb-5">Hi, I'm Julia, a scientist working at the intersection of food, the microbiome and health. I use untargeted mass spectrometry based metabolomics, together with a range of interdisciplinary tools, to identify the molecules in foods and to understand their effects in microbial, animal and human studies. At UC San Diego I founded and led the Global FoodOmics project and developed reference data driven (RDD) metabolomics which reads out diet signatures from untargeted metabolomics data. Before that, I studied marine siderophores and the proteomic responses of marine microbes to iron limitation at UC Santa Barbara and Woods Hole Oceanographic Institution. After helping build the biotech start-up Sapient, I joined the University of Antwerp, where I am Senior Valorization Manager for the IOF PreMeT consortium and co lead FoodOmics research with partners in South Africa and the Philippines.</p>
+          <p class="mb-5">Hi, I'm Julia, a scientist working at the intersection of food, the microbiome and health. I use untargeted mass spectrometry based metabolomics, together with a range of interdisciplinary tools, to identify the molecules in foods and to understand their effects in microbial, animal and human studies. At UC San Diego I founded and led the Global FoodOmics project and developed reference data driven (RDD) metabolomics which reads out diet signatures from untargeted metabolomics data. Before that, I studied marine siderophores and the proteomic responses of marine microbes to iron limitation at UC Santa Barbara and Woods Hole Oceanographic Institution. After launching the biotech spin-off Sapient, I joined the University of Antwerp, where I am Senior Valorization Manager for the IOF PreMeT consortium and co lead FoodOmics research with partners in South Africa and the Philippines.</p>
           <a href="Gauglitz_CV.pdf" download="Gauglitz_CV.pdf" class="mb-5" style="text-decoration: none;">
-          <p class="mb-5" style="font-size: 1.2em; font-weight: bold; color: navy;">Download my CV</p>
+          <p class="mb-5 cv-link">Download my CV</p>
           </a>
 	  <ul class="list-inline list-social-icons mb-0">
   <li class="list-inline-item">
-    <a href="https://www.linkedin.com/in/julia-gauglitz-228a8a39/" target="_blank">
+    <a href="https://www.linkedin.com/in/julia-gauglitz-228a8a39/" target="_blank" title="LinkedIn">
       <span class="fa-stack fa-lg">
         <i class="fa fa-circle fa-stack-2x"></i>
         <i class="fa fa-linkedin fa-stack-1x fa-inverse"></i>
@@ -112,7 +206,7 @@
     </a>
   </li>
   <li class="list-inline-item">
-    <a href="https://github.com/jgauglitz" target="_blank">
+    <a href="https://github.com/jgauglitz" target="_blank" title="GitHub">
       <span class="fa-stack fa-lg">
         <i class="fa fa-circle fa-stack-2x"></i>
         <i class="fa fa-github fa-stack-1x fa-inverse"></i>
@@ -120,7 +214,7 @@
     </a>
   </li>
   <li class="list-inline-item">
-    <a href="mailto:julia.gauglitz@uantwerpen.be" target="_blank">
+    <a href="mailto:julia.gauglitz@uantwerpen.be" target="_blank" title="Email">
       <span class="fa-stack fa-lg">
         <i class="fa fa-circle fa-stack-2x"></i>
         <i class="fa fa-envelope fa-stack-1x fa-inverse"></i>
@@ -128,7 +222,7 @@
     </a>
   </li>
   <li class="list-inline-item">
-    <a href="https://scholar.google.com/citations?user=EfA5G4EAAAAJ&amp;hl=en" target="_blank">
+    <a href="https://scholar.google.com/citations?user=EfA5G4EAAAAJ&amp;hl=en" target="_blank" title="Google Scholar">
       <span class="fa-stack fa-lg">
         <i class="fa fa-circle fa-stack-2x"></i>
         <i class="fa fa-graduation-cap fa-stack-1x fa-inverse"></i>
@@ -149,57 +243,148 @@
         </div>
       </section>
 
-      <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="experience">
+      <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="research">
         <div class="my-auto">
-          <h2 class="mb-5">Research Interests</h2>
+          <h2 class="mb-5">Research Areas</h2>
 
-          <div class="resume-item d-flex flex-column flex-md-row mb-5">
-            <div class="resume-content mr-auto">
+          <div class="research-area mb-5">
+              <h3 class="mb-0">Untargeted Metabolomics</h3>
+              <div class="subheading mb-3">Discovery beyond the annotated</div>
+              <p>Most molecules detected in untargeted mass spectrometry data have no match in spectral libraries. I develop approaches that make this unannotated part of the metabolome interpretable. Reference data-driven (RDD) metabolomics compares experimental data with curated reference datasets, such as the Global FoodOmics collection, to reveal where molecules likely come from, including dietary signatures, without needing to identify each structure.</p>
+              <div class="papers-label">Selected papers</div>
+              <ul class="papers">
+                <li><a href="https://doi.org/10.1038/s41587-022-01368-1" target="_blank">Enhancing untargeted metabolomics using metadata-based source annotation</a> <span class="paper-venue">Nature Biotechnology, 2022</span></li>
+                <li><a href="https://doi.org/10.1021/jasms.5c00372" target="_blank">An Open-Source Platform for Reference Data-Driven Analysis of Untargeted Metabolomics</a> <span class="paper-venue">Journal of the American Society for Mass Spectrometry, 2026</span></li>
+                <li><a href="https://doi.org/10.1038/s41538-026-00802-x" target="_blank">Tracing the origins of molecular signals in food through integrative metabolomics and chemical databases</a> <span class="paper-venue">npj Science of Food, 2026</span></li>
+                <li><a href="https://doi.org/10.1038/s41467-023-44035-y" target="_blank">Open access repository-scale propagated nearest neighbor suspect spectral library for untargeted metabolomics</a> <span class="paper-venue">Nature Communications, 2023</span></li>
+                <li><a href="https://doi.org/10.64898/2026.02.27.708420" target="_blank">Scalable mass-spectrometry-based molecular phylogeny with TreeMS2</a> <span class="paper-venue">bioRxiv (preprint), 2026</span></li>
+              </ul>
+          </div>
+          <div class="research-area mb-5">
+              <h3 class="mb-0">Global FoodOmics and Food Metabolomics</h3>
+              <div class="subheading mb-3">Molecular and microbial composition of foods</div>
+              <p>At UC San Diego I founded and led the Global FoodOmics Project, a multidisciplinary initiative to study the molecular and microbial composition of foods, with more than 40 stakeholders and thousands of food samples. Its reference data underpin RDD metabolomics and the foodMASST search tool. Today I co-lead international FoodOmics projects that apply these methods to local and indigenous foods with partners in South Africa and the Philippines.</p>
+              <div class="row project-row">
+                <div class="col-md-6 mb-3">
+                  <div class="project-box">
+                    <h4>FoodOmics South Africa</h4>
+                    <p>Reference data-driven metabolomics to study the molecular composition of South African foods, funded by Research Foundation &ndash; Flanders (FWO). The project included a computational metabolomics and GNPS workshop in Johannesburg in 2025.</p>
+                  </div>
+                </div>
+                <div class="col-md-6 mb-3">
+                  <div class="project-box">
+                    <h4>FoodOmics Philippines</h4>
+                    <p>Studying the molecular composition of endemic, heirloom and unconventional foods in the Philippines, funded by VLIR-UOS. Filipino partners lead food sampling and mass spectrometry, while the Antwerp team contributes bioinformatics, data workflows and training, including a computational metabolomics and GNPS workshop in Manila in 2026.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="row photo-row">
+                <div class="col-md-6 mb-3">
+                  <figure class="figure">
+                    <img src="img/GFOP_SA_team_outing.jpg" class="figure-img img-fluid rounded" alt="FoodOmics South Africa team" loading="lazy">
+                    <figcaption class="figure-caption">FoodOmics South Africa team at the Cradle of Humankind.</figcaption>
+                  </figure>
+                </div>
+                <div class="col-md-6 mb-3">
+                  <figure class="figure">
+                    <img src="img/GFOP_Ph_team_workshop_organization.jpeg" class="figure-img img-fluid rounded" alt="FoodOmics Philippines workshop team" loading="lazy">
+                    <figcaption class="figure-caption">FoodOmics Philippines workshop organizing team.</figcaption>
+                  </figure>
+                </div>
+              </div>
 
-              <div class="subheading mb-3">&#10004; Untargeted Metabolomics</div>
-              <div class="subheading mb-3">&#10004; Food Metabolomics and Global FoodOmics</div>
-              <div class="subheading mb-3">&#10004; Diet-Driven Microbe-Host Interactions</div>
-              <div class="subheading mb-3">&#10004; Small Molecule Biomarker Discovery</div>
-              <div class="subheading mb-3">&#10004; Microbiome and Multi-Omics Analysis</div>
-              <div class="subheading mb-3">&#10004; Maternal and Newborn Health</div>
-              <div class="subheading mb-3">&#10004; Marine Microbial Chemistry and Proteomics</div>
-
-            </div>
-
+              <div class="papers-label">Selected papers</div>
+              <ul class="papers">
+                <li><a href="https://scholar.google.com/scholar?q=%22Untargeted+mass+spectrometry-based+metabolomics+approach+unveils+molecular+changes+in+raw+and+processed+foods+and+beverages%22" target="_blank">Untargeted mass spectrometry-based metabolomics approach unveils molecular changes in raw and processed foods and beverages</a> <span class="paper-venue">Food Chemistry, 2020</span></li>
+                <li><a href="https://scholar.google.com/scholar?q=%22foodMASST+a+mass+spectrometry+search+tool+for+foods+and+beverages%22" target="_blank">foodMASST a mass spectrometry search tool for foods and beverages</a> <span class="paper-venue">npj Science of Food, 2022</span></li>
+                <li><a href="https://doi.org/10.1016/j.foodchem.2026.151458" target="_blank">Fermentation-induced molecular remodeling in African indigenous tubers: cassava and cocoyam</a> <span class="paper-venue">Food Chemistry, 2026</span></li>
+                <li><a href="https://doi.org/10.64898/2026.12.10.772850" target="_blank">Untargeted metabolomics reveals shared and divergent molecular changes during Bambara groundnut dehulling and malting</a> <span class="paper-venue">bioRxiv (preprint), 2026</span></li>
+              </ul>
+          </div>
+          <div class="research-area mb-5">
+              <h3 class="mb-0">Diet-Driven Microbe-Host Interactions</h3>
+              <div class="subheading mb-3">How diet shapes molecules and microbes</div>
+              <p>Diet shapes both the gut microbiome and host metabolism. By combining metabolomics with microbiome sequencing, I study how changes in diet show up in the molecules and microbes of humans and animals, from dietary intervention trials to zoo animals undergoing a change in diet.</p>
+              <div class="papers-label">Selected papers</div>
+              <ul class="papers">
+                <li><a href="https://scholar.google.com/scholar?q=%22Metabolome-informed+microbiome+analysis+refines+metadata+classifications+and+reveals+unexpected+medication+transfer+in+captive+cheetahs%22" target="_blank">Metabolome-informed microbiome analysis refines metadata classifications and reveals unexpected medication transfer in captive cheetahs</a> <span class="paper-venue">mSystems, 2020</span></li>
+                <li><a href="https://scholar.google.com/scholar?q=%22Baseline+microbiome+and+metabolome+are+associated+with+response+to+ITIS+diet+in+an+exploratory+trial+in+patients+with+rheumatoid+arthritis%22" target="_blank">Baseline microbiome and metabolome are associated with response to ITIS diet in an exploratory trial in patients with rheumatoid arthritis</a> <span class="paper-venue">Clinical and Translational Medicine, 2022</span></li>
+                <li><a href="https://scholar.google.com/scholar?q=%22Wildlife+-+microbiome+interactions+and+disease%3A+exploring+opportunities+for+disease+mitigation+across+ecological+scales%22" target="_blank">Wildlife - microbiome interactions and disease: exploring opportunities for disease mitigation across ecological scales</a> <span class="paper-venue">Drug Discovery Today: Disease Models, 2018</span></li>
+              </ul>
+          </div>
+          <div class="research-area mb-5">
+              <h3 class="mb-0">Microbiome and Multi-Omics Analysis</h3>
+              <div class="subheading mb-3">Open tools and community resources</div>
+              <p>I contribute to open tools and community resources that integrate microbiome, metabolomics and other omics data, and apply them in clinical and environmental studies.</p>
+              <div class="papers-label">Selected papers</div>
+              <ul class="papers">
+                <li><a href="https://scholar.google.com/scholar?q=%22Multiomic+analyses+of+nascent+preterm+infant+microbiomes+differentiation+suggest+opportunities+for+targeted+intervention%22" target="_blank">Multiomic analyses of nascent preterm infant microbiomes differentiation suggest opportunities for targeted intervention</a> <span class="paper-venue">Advanced Biology, 2022</span></li>
+                <li><a href="https://scholar.google.com/scholar?q=%22Reproducible%2C+interactive%2C+scalable+and+extensible+microbiome+data+science+using+QIIME+2%22" target="_blank">Reproducible, interactive, scalable and extensible microbiome data science using QIIME 2</a> <span class="paper-venue">Nature Biotechnology, 2019</span></li>
+                <li><a href="https://scholar.google.com/scholar?q=%22EMPress+enables+tree-guided%2C+interactive%2C+and+exploratory+analyses+of+multi-omic+data+sets%22" target="_blank">EMPress enables tree-guided, interactive, and exploratory analyses of multi-omic data sets</a> <span class="paper-venue">mSystems, 2021</span></li>
+                <li><a href="https://doi.org/10.1093/nargab/lqaf213" target="_blank">SquiDBase: a community resource of raw nanopore data from microbes</a> <span class="paper-venue">NAR Genomics and Bioinformatics, 2026</span></li>
+              </ul>
+          </div>
+          <div class="research-area mb-5">
+              <h3 class="mb-0">Maternal and Newborn Health</h3>
+              <div class="subheading mb-3">Small molecule biomarker discovery</div>
+              <p>As Principal Investigator for the metabolomics biomarker discovery platform funded by the Bill and Melinda Gates Foundation at Sapient, I led small molecule biomarker discovery across more than 20 collaborative studies, including work on human milk composition and fetal growth.</p>
+              <div class="papers-label">Selected papers</div>
+              <ul class="papers">
+                <li><a href="https://scholar.google.com/scholar?q=%22Fetal+abdominal+growth+trajectories%2C+associated+with+maternal+metabolomics+signatures+early+in+pregnancy%2C+are+footprints+for+childhood+growth+and+adiposity%22" target="_blank">Fetal abdominal growth trajectories, associated with maternal metabolomics signatures early in pregnancy, are footprints for childhood growth and adiposity</a> <span class="paper-venue">Lancet Diabetes &amp; Endocrinology, 2022</span></li>
+                <li><a href="https://scholar.google.com/scholar?q=%22An+untargeted+metabolomics+analysis+of+exogenous+chemicals+in+human+milk+and+transfer+to+the+infant%22" target="_blank">An untargeted metabolomics analysis of exogenous chemicals in human milk and transfer to the infant</a> <span class="paper-venue">Clinical and Translational Science, 2022</span></li>
+                <li><a href="https://scholar.google.com/scholar?q=%22Human+milk+bioactive+components+and+child+growth+and+body+composition+in+the+first+2+years%3A+a+systematic+review%22" target="_blank">Human milk bioactive components and child growth and body composition in the first 2 years: a systematic review</a> <span class="paper-venue">Advances in Nutrition, 2024</span></li>
+                <li><a href="https://scholar.google.com/scholar?q=%22Alternative+ready-to-use+therapeutic+food+%28RUTF%29+reduces+recovery+when+compared+to+a+standard+RUTF+in+the+treatment+of+acute+malnutrition+in+children+from+Ghana%22" target="_blank">Alternative ready-to-use therapeutic food (RUTF) reduces recovery when compared to a standard RUTF in the treatment of acute malnutrition in children from Ghana</a> <span class="paper-venue">Global Health: Science and Practice, 2019</span></li>
+              </ul>
+          </div>
+          <div class="research-area">
+              <h3 class="mb-0">Marine Microbial Chemistry and Proteomics</h3>
+              <div class="subheading mb-3">Iron, siderophores and the day-night cycle</div>
+              <p>My PhD and first postdoc focused on how marine microbes acquire iron. I discovered and characterized new amphiphilic siderophores from marine bacteria, and used LC-MS/MS proteomics to follow how marine bacteria and cyanobacteria respond to iron limitation and to the day-night cycle.</p>
+              <div class="papers-label">Selected papers</div>
+              <ul class="papers">
+                <li><a href="https://doi.org/10.1128/msphere.00324-26" target="_blank">Temporal regulation of metabolic processes in the marine diazotroph Crocosphaera watsonii WH8501</a> <span class="paper-venue">mSphere, 2026</span></li>
+                <li><a href="https://scholar.google.com/scholar?q=%22Dynamic+proteome+response+of+a+marine+Vibrio+to+a+gradient+of+iron+and+ferrioxamine+bioavailability%22" target="_blank">Dynamic proteome response of a marine Vibrio to a gradient of iron and ferrioxamine bioavailability</a> <span class="paper-venue">Marine Chemistry, 2021</span></li>
+                <li><a href="https://scholar.google.com/scholar?q=%22Microbial+tailoring+of+acyl+peptidic+siderophores%22" target="_blank">Microbial tailoring of acyl peptidic siderophores</a> <span class="paper-venue">Biochemistry, 2014</span></li>
+                <li><a href="https://scholar.google.com/scholar?q=%22Chemistry+of+Marine+Ligands+and+Siderophores%22" target="_blank">Chemistry of Marine Ligands and Siderophores</a> <span class="paper-venue">Annual Review of Marine Science, 2009</span></li>
+              </ul>
+              <div class="code-link"><a href="https://github.com/jgauglitz/Croco_diel" target="_blank"><i class="fa fa-github"></i> Croco_diel</a>: data and notebooks to reproduce the <i>Crocosphaera watsonii</i> proteomics analyses and figures.</div>
           </div>
 
         </div>
-
       </section>
 
-      <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="projects">
+      <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="techtransfer">
         <div class="my-auto">
-          <h2 class="mb-5">Projects</h2>
+          <h2 class="mb-5">Technology Transfer</h2>
 
           <div class="resume-item d-flex flex-column flex-md-row mb-5">
             <div class="resume-content mr-auto">
-              <div class="subheading mb-3">
-                <a href="https://github.com/jgauglitz/Croco_diel" target="_blank">&#10004; Croco_diel: Temporal proteome shifts in Crocosphaera watsonii</a>
-              </div>
-              <div>Data and notebooks to reproduce the analyses and figures of a diel LC-MS/MS proteomics study of the marine nitrogen-fixing cyanobacterium <i>Crocosphaera watsonii</i> WH8501, including time clustering, GO enrichment and day versus night significance testing.</div>
+              <h3 class="mb-0">Senior Valorization Manager</h3>
+              <div class="subheading mb-3">IOF-PreMeT Consortium, University of Antwerp</div>
+              <div>Negotiates industry collaboration partnerships, realizes valorization opportunities for research results and manages intellectual property. Founding member of the Antwerp Health.AI initiative. Lead organizer and steering committee member of the Collaboration Charter between the University of Antwerp, Antwerp University Hospital and Johnson &amp; Johnson.</div>
+            </div>
+            <div class="resume-date text-md-right">
+              <span class="text-primary">May 2026 - Present</span>
             </div>
           </div>
-
           <div class="resume-item d-flex flex-column flex-md-row mb-5">
             <div class="resume-content mr-auto">
-              <div class="subheading mb-3">
-                <a href="https://github.com/jgauglitz/GNPSDocumentation" target="_blank">&#10004; GNPS Documentation</a>
-              </div>
-              <div>Contributions to the community documentation of GNPS (Global Natural Products Social Molecular Networking), the open-access platform for sharing and analysing tandem mass spectrometry data.</div>
+              <h3 class="mb-0">Valorization Manager</h3>
+              <div class="subheading mb-3">IOF-Precision Medicine Technologies (PreMeT) Consortium, University of Antwerp</div>
+              <div>Managed the interdisciplinary precision medicine technologies consortium and the biomina core facility for bioinformatics services, and led the valorization track of BOF, FWO and EIC funding applications. Business manager for IOF proof-of-concept and VLAIO spin-off innovation mandate projects, including AI-driven de novo peptide sequencing and portable pathogen sequencing.</div>
+            </div>
+            <div class="resume-date text-md-right">
+              <span class="text-primary">Dec 2022 - Apr 2026</span>
             </div>
           </div>
-
           <div class="resume-item d-flex flex-column flex-md-row">
             <div class="resume-content mr-auto">
-              <div class="subheading mb-3">
-                <a href="https://github.com/jgauglitz/tools" target="_blank">&#10004; Microbiome analysis tools</a>
-              </div>
-              <div>A collection of notebooks and scripts for microbiome analyses, including BIOM-to-FASTA conversion and diet analysis of the San Diego Zoo cheetah study.</div>
+              <h3 class="mb-0">Principal Scientist</h3>
+              <div class="subheading mb-3">Sapient Bioanalytics, San Diego, CA</div>
+              <div>Launched the biotech spin-off Sapient with colleagues from UC San Diego in 2020 as a founding member of the leadership team. Within a year the start-up was acquired through a multi-million-dollar venture capital investment. Secured contracts in excess of $15M from industry, academic and NGO partners, led the Bill and Melinda Gates Foundation metabolomics biomarker discovery platform as Principal Investigator, and supervised a team of 22.</div>
+            </div>
+            <div class="resume-date text-md-right">
+              <span class="text-primary">2020 - 2022</span>
             </div>
           </div>
 
@@ -349,124 +534,54 @@
         </div>
       </section>
 
-<section class="resume-section p-3 p-lg-5 d-flex flex-column" id="skills">
-    <div class="my-auto">
-        <h2 class="mb-5">Research Experience</h2>
-
-          <div class="resume-item d-flex flex-column flex-md-row mb-5">
-            <div class="resume-content mr-auto">
-              <h3 class="mb-0">Senior Valorization Manager</h3>
-              <div class="subheading mb-3">IOF-PreMeT Consortium, University of Antwerp</div>
-              <div>Industry collaboration partnerships, valorization of research results and intellectual property management. Founding member of the Antwerp Health.AI initiative. Lead organizer and steering committee member of the Collaboration Charter between the University of Antwerp, Antwerp University Hospital and Johnson &amp; Johnson.</div>
-            </div>
-            <div class="resume-date text-md-right">
-              <span class="text-primary">May 2026 - Present</span>
-            </div>
-          </div>
-          <div class="resume-item d-flex flex-column flex-md-row mb-5">
-            <div class="resume-content mr-auto">
-              <h3 class="mb-0">Valorization Manager</h3>
-              <div class="subheading mb-3">IOF-Precision Medicine Technologies (PreMeT) Consortium, University of Antwerp</div>
-              <div>Management of an interdisciplinary multi-stakeholder precision medicine consortium and the biomina core facility for bioinformatics services. Valorization track of BOF, FWO and EIC funding applications.</div>
-            </div>
-            <div class="resume-date text-md-right">
-              <span class="text-primary">Dec 2022 - Apr 2026</span>
-            </div>
-          </div>
-          <div class="resume-item d-flex flex-column flex-md-row mb-5">
-            <div class="resume-content mr-auto">
-              <h3 class="mb-0">Principal Scientist</h3>
-              <div class="subheading mb-3">Sapient Bioanalytics, San Diego, CA</div>
-              <div>Founding member of the leadership team. Scientific lead and Principal Investigator for Sapient&#39;s Bill and Melinda Gates Foundation metabolomics biomarker discovery platform, with more than 20 collaborative studies. Supervised a team of 22.</div>
-            </div>
-            <div class="resume-date text-md-right">
-              <span class="text-primary">2020 - 2022</span>
-            </div>
-          </div>
-          <div class="resume-item d-flex flex-column flex-md-row mb-5">
-            <div class="resume-content mr-auto">
-              <h3 class="mb-0">Postdoctoral Scholar</h3>
-              <div class="subheading mb-3">Skaggs School of Pharmacy and Pharmaceutical Sciences, University of California San Diego</div>
-              <div>Founded and led the Global FoodOmics Project, a multi-disciplinary initiative to study the microbiome and metabolome of foods. Spearheaded the development of reference data-driven metabolomics analysis. Liaison for the UCSD Center for Microbiome Innovation.</div>
-            </div>
-            <div class="resume-date text-md-right">
-              <span class="text-primary">2017 - 2020</span>
-            </div>
-          </div>
-          <div class="resume-item d-flex flex-column flex-md-row mb-5">
-            <div class="resume-content mr-auto">
-              <h3 class="mb-0">NSF Postdoctoral Research Fellow</h3>
-              <div class="subheading mb-3">Marine Chemistry and Geochemistry Department, Woods Hole Oceanographic Institution</div>
-              <div>Trace metal free culturing and LC-MS/MS-based proteomics of marine bacteria and cyanobacteria under iron limitation.</div>
-            </div>
-            <div class="resume-date text-md-right">
-              <span class="text-primary">2014 - 2017</span>
-            </div>
-          </div>
-          <div class="resume-item d-flex flex-column flex-md-row mb-5">
-            <div class="resume-content mr-auto">
-              <h3 class="mb-0">Assistant Specialist III</h3>
-              <div class="subheading mb-3">Earth Research Institute, University of California Santa Barbara</div>
-            </div>
-            <div class="resume-date text-md-right">
-              <span class="text-primary">2012 - 2014</span>
-            </div>
-          </div>
-          <div class="resume-item d-flex flex-column flex-md-row">
-            <div class="resume-content mr-auto">
-              <h3 class="mb-0">NSF Graduate Research Fellow and Teaching Assistant</h3>
-              <div class="subheading mb-3">University of California Santa Barbara</div>
-              <div>Discovery and structure determination of amphiphilic marine siderophores.</div>
-            </div>
-            <div class="resume-date text-md-right">
-              <span class="text-primary">2006 - 2011</span>
-            </div>
-          </div>
-
-    </div>
-</section>
-
-<section class="resume-section p-3 p-lg-5 d-flex flex-column" id="skillslist">
-  <div class="my-auto">
-    <h2 class="mb-5">Skills</h2>
-
-    <ul class="fa-ul mb-0">
-      <li>
-        <h4 class="mb-3">Scientific:</h4>
-        <p>Metabolomics biomarker discovery, translational and clinical research, maternal and newborn health, nutrition and food metabolomics, natural product chemistry, microbiome, proteomics, data science, liquid chromatography-tandem mass spectrometry</p>
-      </li>
-      <li>
-        <h4 class="mb-3">Instrumentation:</h4>
-        <p>Mass spectrometry, chromatography, liquid handling, analytical chemistry and structure elucidation (UV-Vis, 1D and 2D NMR), fluorescence microscopy, flow cytometry, MinION nanopore sequencer</p>
-      </li>
-      <li>
-        <h4 class="mb-3">Software:</h4>
-        <p>GNPS, MZmine, Cytoscape, Qiita, Jupyter Notebook, R, Python, ChemDraw, Jira, Adobe Illustrator, Microsoft Office</p>
-      </li>
-      <li>
-        <h4 class="mb-3">Laboratory:</h4>
-        <p>Sterile cell culture, trace metal free culturing, protein expression and purification</p>
-      </li>
-      <li>
-        <h4 class="mb-3">Leadership:</h4>
-        <p>Multi-stakeholder management, scientific client liaison, cross-functional communication, contract management, business development, program management and optimization</p>
-      </li>
-      <li>
-        <h4 class="mb-3">Languages:</h4>
-        <p>German (Native), English (Native), Dutch (B2), Spanish (Conversational)</p>
-      </li>
-    </ul>
-  </div>
-</section>
-
-       <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="interests">
+      <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="publications">
         <div class="my-auto">
           <h2 class="mb-5">Publications</h2>
           <div class="resume-item d-flex flex-column flex-md-row mb-5">
             <div class="resume-content mr-auto">
+              <h3 class="mb-0">Untargeted metabolomics reveals shared and divergent molecular changes during Bambara groundnut dehulling and malting.</h3>
+              <div>Mendoza Cantu A, Lephatsi MM, Aleshinloye YA, ..., <b>Gauglitz JM</b>.</div>
+	      <div><a href="https://doi.org/10.64898/2026.12.10.772850" target="_blank">Link to Article</a></div>
+            </div>
+            <div class="resume-date text-md-right">
+              <span class="text-primary">bioRxiv (preprint), 2026</span>
+            </div>
+          </div>
+          <div class="resume-item d-flex flex-column flex-md-row mb-5">
+            <div class="resume-content mr-auto">
+              <h3 class="mb-0">Temporal regulation of metabolic processes in the marine diazotroph Crocosphaera watsonii WH8501.</h3>
+              <div><b>Gauglitz JM</b>, Inomura K, Bittremieux W, Moran DM, McIlvin MR, Saito MA.</div>
+	      <div><a href="https://doi.org/10.1128/msphere.00324-26" target="_blank">Link to Article</a></div>
+            </div>
+            <div class="resume-date text-md-right">
+              <span class="text-primary">mSphere, 2026</span>
+            </div>
+          </div>
+          <div class="resume-item d-flex flex-column flex-md-row mb-5">
+            <div class="resume-content mr-auto">
+              <h3 class="mb-0">Fermentation-induced molecular remodeling in African indigenous tubers: cassava and cocoyam.</h3>
+              <div>Mendoza Cantu A, Lephatsi MM, Aleshinloye YA, ..., <b>Gauglitz JM</b>, Tugizimana F.</div>
+	      <div><a href="https://doi.org/10.1016/j.foodchem.2026.151458" target="_blank">Link to Article</a></div>
+            </div>
+            <div class="resume-date text-md-right">
+              <span class="text-primary">Food Chemistry, 2026</span>
+            </div>
+          </div>
+          <div class="resume-item d-flex flex-column flex-md-row mb-5">
+            <div class="resume-content mr-auto">
+              <h3 class="mb-0">Scalable mass-spectrometry-based molecular phylogeny with TreeMS2.</h3>
+              <div>Dierckx M, Adams C, <b>Gauglitz JM</b>, Bittremieux W.</div>
+	      <div><a href="https://doi.org/10.64898/2026.02.27.708420" target="_blank">Link to Article</a></div>
+            </div>
+            <div class="resume-date text-md-right">
+              <span class="text-primary">bioRxiv (preprint), 2026</span>
+            </div>
+          </div>
+          <div class="resume-item d-flex flex-column flex-md-row mb-5">
+            <div class="resume-content mr-auto">
               <h3 class="mb-0">Tracing the origins of molecular signals in food through integrative metabolomics and chemical databases.</h3>
               <div>Mendoza Cantu A, <b>Gauglitz JM∗</b>, Bittremieux W∗.</div>
-	      <div><a href="https://scholar.google.com/scholar?q=%22Tracing+the+origins+of+molecular+signals+in+food+through+integrative+metabolomics+and+chemical+databases%22" target="_blank">Find Article</a></div>
+	      <div><a href="https://doi.org/10.1038/s41538-026-00802-x" target="_blank">Link to Article</a></div>
             </div>
             <div class="resume-date text-md-right">
               <span class="text-primary">npj Science of Food, 2026</span>
@@ -476,7 +591,7 @@
             <div class="resume-content mr-auto">
               <h3 class="mb-0">SquiDBase: a community resource of raw nanopore data from microbes.</h3>
               <div>Cuypers WL, Ceylan H, Turcksin E, ..., <b>Gauglitz JM</b>, ..., Laukens K.</div>
-	      <div><a href="https://scholar.google.com/scholar?q=%22SquiDBase%3A+a+community+resource+of+raw+nanopore+data+from+microbes%22" target="_blank">Find Article</a></div>
+	      <div><a href="https://doi.org/10.1093/nargab/lqaf213" target="_blank">Link to Article</a></div>
             </div>
             <div class="resume-date text-md-right">
               <span class="text-primary">NAR Genomics and Bioinformatics, 2026</span>
@@ -486,7 +601,7 @@
             <div class="resume-content mr-auto">
               <h3 class="mb-0">An Open-Source Platform for Reference Data-Driven Analysis of Untargeted Metabolomics.</h3>
               <div>Mendoza Cantu A, <b>Gauglitz JM∗</b>, Bittremieux W∗.</div>
-	      <div><a href="https://scholar.google.com/scholar?q=%22An+Open-Source+Platform+for+Reference+Data-Driven+Analysis+of+Untargeted+Metabolomics%22" target="_blank">Find Article</a></div>
+	      <div><a href="https://doi.org/10.1021/jasms.5c00372" target="_blank">Link to Article</a></div>
             </div>
             <div class="resume-date text-md-right">
               <span class="text-primary">Journal of the American Society for Mass Spectrometry, 2026</span>
@@ -526,7 +641,7 @@
             <div class="resume-content mr-auto">
               <h3 class="mb-0">Open access repository-scale propagated nearest neighbor suspect spectral library for untargeted metabolomics.</h3>
               <div>Bittremieux W, Avalon NE, Thomas SP, ..., <b>Gauglitz JM</b>, ..., Dorrestein PC.</div>
-	      <div><a href="https://scholar.google.com/scholar?q=%22Open+access+repository-scale+propagated+nearest+neighbor+suspect+spectral+library+for+untargeted+metabolomics%22" target="_blank">Find Article</a></div>
+	      <div><a href="https://doi.org/10.1038/s41467-023-44035-y" target="_blank">Link to Article</a></div>
             </div>
             <div class="resume-date text-md-right">
               <span class="text-primary">Nature Communications, 2023</span>
@@ -556,7 +671,7 @@
             <div class="resume-content mr-auto">
               <h3 class="mb-0">Enhancing untargeted metabolomics using metadata-based source annotation.</h3>
               <div><b>Gauglitz JM∗</b>, West KA∗, Bittremieux W∗, ..., Dorrestein PC.</div>
-	      <div><a href="https://scholar.google.com/scholar?q=%22Enhancing+untargeted+metabolomics+using+metadata-based+source+annotation%22" target="_blank">Find Article</a></div>
+	      <div><a href="https://doi.org/10.1038/s41587-022-01368-1" target="_blank">Link to Article</a></div>
             </div>
             <div class="resume-date text-md-right">
               <span class="text-primary">Nature Biotechnology, 2022</span>
