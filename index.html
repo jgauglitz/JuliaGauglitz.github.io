@@ -138,12 +138,51 @@
     .code-link {
       margin-top: 0.5rem;
     }
-    @media (max-width: 575px) {
+     @media (max-width: 575px) {
       h1 {
         font-size: 3.5rem;
       }
     }
+
+    /* Research Vision section */
+
+    #researchvision {
+      background-color: #f3f4f6;
+      justify-content: center;
+      min-height: auto;
+    }
+
+    #researchvision .vision-content {
+      max-width: 850px;
+    }
+
+    #researchvision h2 {
+      font-size: 2.4rem;
+    }
+
+    #researchvision .vision-statement {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 2.8rem;
+      font-weight: 600;
+      color: var(--navy);
+      text-transform: none;
+      line-height: 1.15;
+      margin-bottom: 1.5rem;
+    }
+
+    #researchvision p {
+      font-size: 1.1rem;
+      line-height: 1.7;
+    }
+
+    @media (min-width: 992px) {
+      #researchvision {
+        min-height: 65vh;
+      }
+    }
+
   </style>
+</style>
 
 
 </head>
@@ -256,12 +295,18 @@
       </section>
 
 <section class="resume-section p-3 p-lg-5 d-flex flex-column"
-         id="researchvision" style="min-height: auto;">
-  <div>
+         id="researchvision">
+
+  <div class="vision-content">
     <h2 class="mb-4">Research Vision</h2>
-    <p>My research addresses a fundamental challenge in molecular science: how to understand the biological roles of the vast chemical diversity revealed by modern analytical technologies. I am particularly interested in moving beyond molecular cataloguing towards understanding how small molecules mediate interactions within and between biological ecosystems.</p>
-    <p>By integrating analytical chemistry, microbial physiology and computational metabolomics, I aim to develop approaches that connect molecular diversity to biological function, including for molecules that remain structurally uncharacterized.</p>
+    <h3 class="vision-statement">
+      Understanding molecular function beyond molecular identity
+    </h3>
+    <p>My research addresses a fundamental challenge in molecular science: understanding the biological functions of the vast chemical diversity revealed by modern analytical technologies.</p>
+    <p>By integrating analytical chemistry, microbial physiology and computational metabolomics, I seek to understand how molecular functions emerge and change within and across biological ecosystems, even when the underlying molecular structures remain unknown.</p>
+    <p class="mb-0">My long-term ambition is to develop conceptual and analytical frameworks that move molecular science beyond structural annotation and establish how chemical diversity shapes biological processes.</p>
   </div>
+
 </section>
 		
       <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="research">
